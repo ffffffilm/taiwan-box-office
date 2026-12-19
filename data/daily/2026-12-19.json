@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-19",
+  "source": "MovieArena",
+  "films": [
+    {
+      "rank": 1,
+      "title": "復仇者聯盟：末日崛起",
+      "seats": 98288,
+      "attendance": 58942,
+      "rate": 59.97,
+      "d_minus_1": 151.48,
+      "d_minus_7": null
+    },
+    {
+      "rank": 2,
+      "title": "沙丘：第三部",
+      "seats": 59262,
+      "attendance": 21344,
+      "rate": 36.02,
+      "d_minus_1": 169.84,
+      "d_minus_7": null
+    },
+    {
+      "rank": 3,
+      "title": "高寮大劫",
+      "seats": 10606,
+      "attendance": 2657,
+      "rate": 25.05,
+      "d_minus_1": 181.99,
+      "d_minus_7": 38.69
+    },
+    {
+      "rank": 4,
+      "title": "飢餓遊戲：黎明收割",
+      "seats": 7897,
+      "attendance": 2271,
+      "rate": 28.76,
+      "d_minus_1": 194.77,
+      "d_minus_7": 39.66
+    },
+    {
+      "rank": 5,
+      "title": "哥吉拉-0.0",
+      "seats": 4075,
+      "attendance": 1251,
+      "rate": 30.7,
+      "d_minus_1": 169.05,
+      "d_minus_7": 34.13
+    },
+    {
+      "rank": 6,
+      "title": "歡迎光臨魔法秘境",
+      "seats": 3414,
+      "attendance": 800,
+      "rate": 23.43,
+      "d_minus_1": 408.16,
+      "d_minus_7": 31.61
+    },
+    {
+      "rank": 7,
+      "title": "2026-2027 &TEAM CONCERT TOUR ‘Mark on Yo",
+      "seats": 706,
+      "attendance": 689,
+      "rate": 97.59,
+      "d_minus_1": null,
+      "d_minus_7": null
+    },
+    {
+      "rank": 8,
+      "title": "晚窒息",
+      "seats": 2064,
+      "attendance": 613,
+      "rate": 29.7,
+      "d_minus_1": 333.15,
+      "d_minus_7": 52.94
+    },
+    {
+      "rank": 9,
+      "title": "袒裎相見",
+      "seats": 1571,
+      "attendance": 579,
+      "rate": 36.86,
+      "d_minus_1": 172.84,
+      "d_minus_7": 40.49
+    },
+    {
+      "rank": 10,
+      "title": "名偵探柯南 第30號殺人事件",
+      "seats": 2740,
+      "attendance": 515,
+      "rate": 18.8,
+      "d_minus_1": 336.6,
+      "d_minus_7": 32.72
+    },
+    {
+      "rank": 11,
+      "title": "神隱少女",
+      "seats": 2021,
+      "attendance": 473,
+      "rate": 23.4,
+      "d_minus_1": 372.44,
+      "d_minus_7": 17.56
+    },
+    {
+      "rank": 12,
+      "title": "庫洛魔法使 劇場版：被封印的卡片",
+      "seats": 1634,
+      "attendance": 352,
+      "rate": 21.54,
+      "d_minus_1": 130.37,
+      "d_minus_7": 42.93
+    },
+    {
+      "rank": 13,
+      "title": "黑球",
+      "seats": 875,
+      "attendance": 266,
+      "rate": 30.4,
+      "d_minus_1": 170.51,
+      "d_minus_7": 56.36
+    },
+    {
+      "rank": 14,
+      "title": "暴雪",
+      "seats": 1479,
+      "attendance": 240,
+      "rate": 16.23,
+      "d_minus_1": 147.24,
+      "d_minus_7": 27.3
+    },
+    {
+      "rank": 15,
+      "title": "你與花火與約定",
+      "seats": 690,
+      "attendance": 170,
+      "rate": 24.64,
+      "d_minus_1": 193.18,
+      "d_minus_7": 36.8
+    },
+    {
+      "rank": 16,
+      "title": "戴帽子的貓",
+      "seats": 1262,
+      "attendance": 143,
+      "rate": 11.33,
+      "d_minus_1": 433.33,
+      "d_minus_7": 17.0
+    },
+    {
+      "rank": 17,
+      "title": "劇場版 來自深淵: 覺醒的神祕",
+      "seats": 1835,
+      "attendance": 137,
+      "rate": 7.47,
+      "d_minus_1": 187.67,
+      "d_minus_7": 20.88
+    },
+    {
+      "rank": 18,
+      "title": "劇場版 排球少年!! 垃圾場的決戰",
+      "seats": 2137,
+      "attendance": 126,
+      "rate": 5.9,
+      "d_minus_1": 360.0,
+      "d_minus_7": 16.98
+    },
+    {
+      "rank": 19,
+      "title": "南國再見，南國",
+      "seats": 692,
+      "attendance": 74,
+      "rate": 10.69,
+      "d_minus_1": 194.74,
+      "d_minus_7": 12.31
+    },
+    {
+      "rank": 20,
+      "title": "皎潔深宵之月",
+      "seats": 214,
+      "attendance": 52,
+      "rate": 24.3,
+      "d_minus_1": 577.78,
+      "d_minus_7": 48.6
+    },
+    {
+      "rank": 21,
+      "title": "青春豬頭少年不會夢到親愛好朋友",
+      "seats": 666,
+      "attendance": 49,
+      "rate": 7.36,
+      "d_minus_1": 175.0,
+      "d_minus_7": 5.66
+    },
+    {
+      "rank": 22,
+      "title": "我就是洛基",
+      "seats": 301,
+      "attendance": 49,
+      "rate": 16.28,
+      "d_minus_1": 163.33,
+      "d_minus_7": 11.84
+    },
+    {
+      "rank": 23,
+      "title": "泡泡糖女孩",
+      "seats": 445,
+      "attendance": 47,
+      "rate": 10.56,
+      "d_minus_1": 85.45,
+      "d_minus_7": null
+    },
+    {
+      "rank": 24,
+      "title": "毒境突圍",
+      "seats": 458,
+      "attendance": 44,
+      "rate": 9.61,
+      "d_minus_1": 112.82,
+      "d_minus_7": null
+    },
+    {
+      "rank": 25,
+      "title": "門當父不對之親家駕到",
+      "seats": 414,
+      "attendance": 37,
+      "rate": 8.94,
+      "d_minus_1": 925.0,
+      "d_minus_7": 6.06
+    },
+    {
+      "rank": 26,
+      "title": "情慾下的自尊：慟哭",
+      "seats": 455,
+      "attendance": 20,
+      "rate": 4.4,
+      "d_minus_1": 166.67,
+      "d_minus_7": null
+    },
+    {
+      "rank": 27,
+      "title": "暴戾夜2",
+      "seats": 483,
+      "attendance": 19,
+      "rate": 3.93,
+      "d_minus_1": null,
+      "d_minus_7": 4.73
+    },
+    {
+      "rank": 28,
+      "title": "與達賴喇嘛談心：尋找幸福的智慧",
+      "seats": 200,
+      "attendance": 19,
+      "rate": 9.5,
+      "d_minus_1": 146.15,
+      "d_minus_7": 10.92
+    },
+    {
+      "rank": 29,
+      "title": "劇場版《魔法科高中的劣等生 四葉繼承篇》",
+      "seats": 289,
+      "attendance": 18,
+      "rate": 6.23,
+      "d_minus_1": 360.0,
+      "d_minus_7": 8.18
+    },
+    {
+      "rank": 30,
+      "title": "JIM QUEEN : 肌情四射",
+      "seats": 72,
+      "attendance": 18,
+      "rate": 25.0,
+      "d_minus_1": null,
+      "d_minus_7": 31.58
+    },
+    {
+      "rank": 31,
+      "title": "M.I.S.S.I.O.N. 歌劇般的潛入搜查官",
+      "seats": 180,
+      "attendance": 17,
+      "rate": 9.44,
+      "d_minus_1": null,
+      "d_minus_7": 5.07
+    },
+    {
+      "rank": 32,
+      "title": "屍變終夜",
+      "seats": 333,
+      "attendance": 13,
+      "rate": 3.9,
+      "d_minus_1": 185.71,
+      "d_minus_7": 3.85
+    },
+    {
+      "rank": 33,
+      "title": "角落小夥伴電影版：從天而降的雲之冒險",
+      "seats": 520,
+      "attendance": 12,
+      "rate": 2.31,
+      "d_minus_1": 60.0,
+      "d_minus_7": 42.86
+    },
+    {
+      "rank": 34,
+      "title": "重返巔峰北壁",
+      "seats": 36,
+      "attendance": 12,
+      "rate": 33.33,
+      "d_minus_1": 200.0,
+      "d_minus_7": 8.76
+    },
+    {
+      "rank": 35,
+      "title": "微笑之後：曾雅妮",
+      "seats": 114,
+      "attendance": 11,
+      "rate": 9.65,
+      "d_minus_1": 275.0,
+      "d_minus_7": 5.61
+    },
+    {
+      "rank": 36,
+      "title": "燕尾蝶 4K全新修復版",
+      "seats": 36,
+      "attendance": 9,
+      "rate": 25.0,
+      "d_minus_1": null,
+      "d_minus_7": 4.25
+    },
+    {
+      "rank": 37,
+      "title": "致遙不可及彼方的你",
+      "seats": 49,
+      "attendance": 7,
+      "rate": 14.29,
+      "d_minus_1": null,
+      "d_minus_7": 6.36
+    },
+    {
+      "rank": 38,
+      "title": "聽鯨魚在唱歌",
+      "seats": 76,
+      "attendance": 0,
+      "rate": 0.0,
+      "d_minus_1": 0.0,
+      "d_minus_7": null
+    },
+    {
+      "rank": 39,
+      "title": "麵包超人電影版：潘坦與約定之星",
+      "seats": 83,
+      "attendance": 0,
+      "rate": 0.0,
+      "d_minus_1": 0.0,
+      "d_minus_7": 0.0
+    },
+    {
+      "rank": 40,
+      "title": "有用的人",
+      "seats": 76,
+      "attendance": 0,
+      "rate": 0.0,
+      "d_minus_1": 0.0,
+      "d_minus_7": 0.0
+    }
+  ],
+  "summary": {
+    "total_films": 40,
+    "total_seats": 208748,
+    "total_attendance": 92095,
+    "avg_rate": 44.12,
+    "top_film": "復仇者聯盟：末日崛起",
+    "top_rate": 59.97
+  }
+}
